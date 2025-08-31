@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tables de multiplication</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>Tables de multiplication pour ma fille</h1>
+</header>
+
+<div class="container">
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <button id="toggleTables">📚 Tables</button>
+    <ul id="tablesList" class="hidden">
+      <li><button onclick="showTable(1)">Table 1</button></li>
+      <li><button onclick="showTable(2)">Table 2</button></li>
+      <li><button onclick="showTable(3)">Table 3</button></li>
+      <li><button onclick="showTable(4)">Table 4</button></li>
+      <li><button onclick="showTable(5)">Table 5</button></li>
+      <li><button onclick="showTable(6)">Table 6</button></li>
+      <li><button onclick="showTable(7)">Table 7</button></li>
+      <li><button onclick="showTable(8)">Table 8</button></li>
+      <li><button onclick="showTable(9)">Table 9</button></li>
+      <li><button onclick="showTable(10)">Table 10</button></li>
+    </ul>
+  </aside>
+
+    <!-- Contenu principal -->
+    <main>
+      <div class="card">
+        <div id="question">Aller Allia, clique sur "Nouvelle question"</div>
+        <input type="number" id="answer" placeholder="Réponse" autofocus>
+        <div id="result"></div>
+        <div class="buttons">
+          <button onclick="checkAnswer()">Valider</button>
+          <button onclick="newQuestion()">Nouvelle question</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Pop-up table -->
+  <div id="popup" class="popup hidden"></div>
+</body>
+</html>
+
+
+
+
