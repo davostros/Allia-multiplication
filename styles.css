@@ -93,8 +93,8 @@ main {
 /* Popup */
 .popup {
   position: fixed;
-  top: 50%;
-  left: 50%;
+  top: 270px;
+  left: 290px;
   transform: translate(-50%, -50%);
   background: pink;
   border: 1px solid #8425e2;
@@ -117,6 +117,11 @@ main {
   .sidebar {
     width: 100%;
     text-align: center;
+  }
+  .popup{
+    top: 50%;
+    left:50%;
+    transform: translate(-50%, -50%);
   }
 
 }

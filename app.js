@@ -52,6 +52,12 @@ function showTable(n) {
     }
   });
 }
+// Gestion ouverture/fermeture des tables
+document.getElementById("toggleTables").addEventListener("click", function () {
+  const list = document.getElementById("tablesList");
+  list.classList.toggle("hidden");
+});
+
 
 newQuestion();
 
